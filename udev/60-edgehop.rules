@@ -1,0 +1,5 @@
+# Allow the logged-in user to talk HID++ to Logitech devices (edgehop)
+# USB / Unifying receiver devices
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="046d", MODE="0660", TAG+="uaccess"
+# Bluetooth-connected Logitech devices (kernel name format: 0005:046D:XXXX.NNNN)
+SUBSYSTEM=="hidraw", KERNELS=="0005:046D:*", MODE="0660", TAG+="uaccess"

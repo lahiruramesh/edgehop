@@ -1,0 +1,22 @@
+{
+  "dwellMs": 150,
+  "cooldownMs": 4000,
+  "edges": {
+    "left": null,
+    "right": null
+  },
+  "devices": [
+    {
+      "name": "M720 Triathlon",
+      "productId": "b015",
+      "enabled": true,
+      "edges": { "left": 3, "right": 3 }
+    },
+    {
+      "name": "MX Keys Mini",
+      "productId": "b369",
+      "enabled": true,
+      "edges": { "left": 3, "right": 3 }
+    }
+  ]
+}
